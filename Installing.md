@@ -17,7 +17,7 @@
 
 ## Install requirements & init db
 
-`source venv/env/bin/activate`
+`source venv/bin/activate`
 
 `pip install -r requirements.txt`
 
